@@ -1,16 +1,30 @@
-## Hi there 👋
+# Ana Marques
 
-<!--
-**ana-marques-dev/ana-marques-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedora Back-end Java em formação
 
-Here are some ideas to get you started:
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento Back-end e interesse em construir aplicações utilizando Java e Spring Boot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+- Interesse em desenvolvimento de software.
+- Foco em APIs REST e aplicações Back-end.
+- Buscando desenvolver habilidades técnicas por meio de estudos e projetos práticos.
+
+## Tecnologias e ferramentas
+
+**Em aprendizado:**
+- Java
+- Git e GitHub
+
+**Próximos estudos:**
+- Spring Boot
+- SQL e PostgreSQL
+- APIs REST
+
+## Objetivo profissional
+
+Aprimorar meus conhecimentos em Java e no ecossistema Spring, desenvolvendo aplicações Back-end e adquirindo experiência na construção de soluções de software.
+
+---
+
+*Em constante aprendizado e evolução.*
